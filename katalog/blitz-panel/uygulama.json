@@ -1,0 +1,23 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/BlitzPanel",
+  "ad": "Blitz Panel",
+  "ozet": "WoT Blitz mağazası, tank özellikleri ve 360 derece zırh, üst çubukta küçük bir pencerede.",
+  "aciklama": "Üst çubuktaki tank düğmesine basınca küçük bir pencere açılıyor. Mağazadaki bütün teklifleri fiyatı, indirimi ve kalan süresiyle görüyor, ücretsiz ya da yeni olanları süzebiliyorsun.\n\nTank arayıp canını, hasarını, zırhını ve hareketini inceliyor, zırh modelini çevirerek bakabiliyorsun. Bilgiler wargaming.net ve armor.wotinspector.com sitelerinden geliyor.",
+  "renk": "#c98a2b",
+  "tur": "eklenti",
+  "ac": {
+    "tur": "masaustu",
+    "deger": "dev.tarik.BlitzPanel.desktop"
+  },
+  "github": "tarikoranje-alt/blitz-panel",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "icon.svg",
+      "extension"
+    ],
+    "not": "Oturumu bir kez kapatıp açınca yeni hali çalışır."
+  }
+}

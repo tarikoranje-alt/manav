@@ -1,0 +1,25 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/Satranc",
+  "ad": "Satranç",
+  "ozet": "Stockfish'e karşı on seviyede satranç; istersen kendi taşlarını ve tahtanı tasarla.",
+  "aciklama": "Bilgisayara karşı oynanan, internetsiz çalışan bir satranç uygulaması. Rakipler 400 Elo'luk Tıfıl'dan tam güçteki Stockfish'e kadar on seviye. İpucu alabilir, hamleni geri alabilir, biten oyunu baştan inceleyebilirsin.\n\nÖzel satranç bölümünde nasıl hareket edeceğini kareleri işaretleyerek belirlediğin yeni taşlar yapılıyor. Bu taşlarla 4×4'ten 12×10'a kadar tahtalar dizip Fairy-Stockfish'e karşı oynayabiliyorsun.\n\nSatranç kuralları uygulamanın kendi kodunda yazılı ve hamle sayma testiyle doğrulandı.",
+  "renk": "#b58863",
+  "repo": "satranc",
+  "tur": "oyun",
+  "haric": [
+    "/motor/"
+  ],
+  "ac": {
+    "tur": "masaustu",
+    "deger": "dev.tarik.Satranc.desktop"
+  },
+  "github": "tarikoranje-alt/satranc",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "icon.svg"
+    ]
+  }
+}

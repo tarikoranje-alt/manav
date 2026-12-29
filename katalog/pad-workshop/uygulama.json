@@ -1,0 +1,27 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/PadAtolyesi",
+  "ad": "Pad Workshop",
+  "ozet": "Launchpad'de ya da ekranda ışıklı ve sesli şarkılar yap, çal.",
+  "aciklama": "Novation Launchpad için ışık ve ses atölyesi. Her tuşa ses ve ışık animasyonu yerleştirip kendi şarkını yapıyor, sonra Launchpad'in üstünde ya da doğrudan ekranda çalıyorsun.\n\nLinux ve Mac'te çalışıyor, altı dil destekliyor. Hazır paketleri GitHub sayfasında.",
+  "renk": "#7c4dff",
+  "github": "tarikoranje-alt/PadWorkshop",
+  "tur": "masaustu",
+  "ac": {
+    "tur": "masaustu",
+    "deger": "io.github.tarikoranje_alt.PadWorkshop.desktop"
+  },
+  "kur": {
+    "flatpak": "io.github.tarikoranje_alt.PadWorkshop",
+    "dosya": {
+      "aarch64": "PadWorkshop-ARM64.flatpak",
+      "x86_64": "PadWorkshop-Linux-x64.tar.gz"
+    },
+    "arsiv": {
+      "klasor": "PadWorkshop",
+      "calistir": "pad-workshop",
+      "simge": "icon.png",
+      "kategori": "AudioVideo;Audio;Music;"
+    }
+  }
+}

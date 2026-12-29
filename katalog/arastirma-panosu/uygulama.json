@@ -1,0 +1,25 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/ArastirmaPanosu",
+  "ad": "Araştırma Panosu",
+  "ozet": "Notları ve fotoğrafları iğneleyip kırmızı iplerle bağladığın üç boyutlu dedektif panosu.",
+  "aciklama": "Filmlerdeki dedektif duvarı gibi: mantar tahtaya not ve fotoğraf asıyor, aralarına ip çekiyorsun. Işık, gölge ve iplerin sarkması gerçek zamanlı çiziliyor.\n\nYan tarayıcıda bulduğun bir resmi tek tıkla panoya asabiliyorsun. Birden fazla araştırma tutabiliyor, hepsi yalnızca bu bilgisayarda saklanıyor.",
+  "renk": "#c0762f",
+  "tur": "masaustu",
+  "haric": [
+    "/film/",
+    "/web/film.js"
+  ],
+  "ac": {
+    "tur": "masaustu",
+    "deger": "dev.tarik.ArastirmaPanosu.desktop"
+  },
+  "github": "tarikoranje-alt/arastirma-panosu",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "icons"
+    ]
+  }
+}

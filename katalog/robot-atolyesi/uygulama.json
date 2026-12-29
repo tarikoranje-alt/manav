@@ -1,0 +1,21 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/RobotAtolyesi",
+  "ad": "Robot Atölyesi",
+  "ozet": "Motor, piston ve pille kendi robotunu kurduğun fizik oyunu.",
+  "aciklama": "Parçaları birbirine takıp makineler kuruyorsun: blok, çubuk, tekerlek, ayak, yay. Motorları ve pistonları pile kabloyla bağlayınca hepsi hareket ediyor.\n\nKazanmak ya da kaybetmek yok. Hazır arabayı veya yürüyen robotu açıp kurcalayabilir, kendi yaptıklarını kaydedebilirsin.",
+  "renk": "#4a90d9",
+  "tur": "oyun",
+  "ac": {
+    "tur": "masaustu",
+    "deger": "dev.tarik.RobotAtolyesi.desktop"
+  },
+  "github": "tarikoranje-alt/robot-atolyesi",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "icon.svg"
+    ]
+  }
+}

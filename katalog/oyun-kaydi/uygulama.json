@@ -1,0 +1,22 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/OyunKaydi",
+  "ad": "Oyun Kaydı",
+  "ozet": "Oyun oynarken kısayol tuşuyla hafif ekran kaydı.",
+  "aciklama": "Super + R ile kayıt başlıyor ve duruyor, Super + T ile duraklıyor. Kayıt sürerken sol üstte minik bir REC işareti görünüyor ama pencere kaydında videoya girmiyor.\n\nOyunu yavaşlatmaması için hafif tutuldu; kayıt yokken arka planda çalışan bir program yok.",
+  "renk": "#d04545",
+  "tur": "eklenti",
+  "ac": {
+    "tur": "masaustu",
+    "deger": "oyun-kaydi.desktop"
+  },
+  "github": "tarikoranje-alt/oyun-kaydi",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "oyun-kaydi@tarik"
+    ],
+    "not": "Oturumu bir kez kapatıp açınca yeni hali çalışır."
+  }
+}

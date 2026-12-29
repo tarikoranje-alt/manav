@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# henüz herkese açık olmayan uygulamalar: yayınlanınca satırı sil
+/katalog/windows-11/

@@ -1,0 +1,26 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/Dinle",
+  "ad": "Şarkestur",
+  "ozet": "Telefon ve bilgisayar için sade müzik ve podcast çalar.",
+  "aciklama": "Aradığın şarkıyı ya da podcast'i bulup çalıyor, listelerine ekliyor ve indiriyor. Zamanlı şarkı sözleri, ekolayzer ve uyku zamanlayıcısı var.\n\nÇocuk modunda yalnızca ilahiler ve çocuk şarkıları açılıyor, kapatmak o cihaza özel bir şifre istiyor.\n\nTelefon ve bilgisayar sürümü aynı çekirdeği paylaşıyor.",
+  "renk": "#e0a92e",
+  "tur": "masaustu",
+  "haric": [
+    "/kidcode/gizli/",
+    "/trailer/"
+  ],
+  "ac": {
+    "tur": "masaustu",
+    "deger": "com.tarik.Sarkestur.desktop"
+  },
+  "github": "tarikoranje-alt/sarkestur",
+  "gorunur": "public",
+  "kur": {
+    "betik": "desktop/install.sh",
+    "yollar": [
+      "desktop",
+      "app/src/main/java/com/tarik/dinle/core"
+    ]
+  }
+}

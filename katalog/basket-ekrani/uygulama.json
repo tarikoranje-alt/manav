@@ -1,0 +1,23 @@
+{
+  "eklendi": "2026-12-28",
+  "klasor": "~/BasketEkrani",
+  "ad": "Basket Ekranı",
+  "ozet": "Uygulamalarını basket atarak açtığın ana ekran.",
+  "aciklama": "Listeden bir uygulama seçiyor, topu geri çekip bırakıyorsun. Top potaya girerse uygulama açılıyor, girmezse bir daha deniyorsun.\n\nBilgisayarda tam ekran oyun ya da duvar kağıdının yerine geçen canlı masaüstü olarak, telefonda ana ekran olarak çalışıyor.",
+  "renk": "#e0702c",
+  "tur": "oyun",
+  "ac": {
+    "tur": "masaustu",
+    "deger": "basket-ekrani.desktop"
+  },
+  "github": "tarikoranje-alt/basket-ekrani",
+  "gorunur": "public",
+  "kur": {
+    "yollar": [
+      "install.sh",
+      "icon.svg",
+      "masaustu",
+      "eklenti"
+    ]
+  }
+}
